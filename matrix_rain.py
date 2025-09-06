@@ -4,6 +4,8 @@ import random
 import sys
 from collections import deque
 
+#pip install pygame opencv-python numpy
+
 # --- Setup ---
 pygame.init()
 FONT_SIZE = 20
